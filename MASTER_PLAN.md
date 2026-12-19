@@ -165,7 +165,7 @@ branchdb/
 You are implementing **BranchDB**, an instant zero-copy PostgreSQL database branching engine and Git-aware proxy in Go 1.23 + React 19.
 
 ### Execution Plan:
-1. Initialize Go module `github.com/alexandrmotologa/branchdb` in `B:\workgit\branchdb`.
+1. Initialize Go module `github.com/alexandrmotologa/branchdb` at the repository root.
 2. Implement `internal/proxy/` to listen on port 5433, handle the PostgreSQL wire protocol handshake, and route connections dynamically based on the active Git branch.
 3. Implement `internal/git/watcher.go` to observe `.git/HEAD` and detect branch switches in real time.
 4. Implement `internal/engine/template_clone.go` to execute sub-300ms zero-copy database branching using PostgreSQL TEMPLATE cloning.
